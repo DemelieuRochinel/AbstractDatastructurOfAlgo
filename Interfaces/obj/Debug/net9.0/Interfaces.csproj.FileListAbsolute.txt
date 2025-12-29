@@ -1,0 +1,14 @@
+C:\Users\lekeu\Desktop\AllFoulder\LearnInterface\Interfaces\bin\Debug\net9.0\Interfaces.exe
+C:\Users\lekeu\Desktop\AllFoulder\LearnInterface\Interfaces\bin\Debug\net9.0\Interfaces.deps.json
+C:\Users\lekeu\Desktop\AllFoulder\LearnInterface\Interfaces\bin\Debug\net9.0\Interfaces.runtimeconfig.json
+C:\Users\lekeu\Desktop\AllFoulder\LearnInterface\Interfaces\bin\Debug\net9.0\Interfaces.dll
+C:\Users\lekeu\Desktop\AllFoulder\LearnInterface\Interfaces\bin\Debug\net9.0\Interfaces.pdb
+C:\Users\lekeu\Desktop\AllFoulder\LearnInterface\Interfaces\obj\Debug\net9.0\Interfaces.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lekeu\Desktop\AllFoulder\LearnInterface\Interfaces\obj\Debug\net9.0\Interfaces.AssemblyInfoInputs.cache
+C:\Users\lekeu\Desktop\AllFoulder\LearnInterface\Interfaces\obj\Debug\net9.0\Interfaces.AssemblyInfo.cs
+C:\Users\lekeu\Desktop\AllFoulder\LearnInterface\Interfaces\obj\Debug\net9.0\Interfaces.csproj.CoreCompileInputs.cache
+C:\Users\lekeu\Desktop\AllFoulder\LearnInterface\Interfaces\obj\Debug\net9.0\Interfaces.dll
+C:\Users\lekeu\Desktop\AllFoulder\LearnInterface\Interfaces\obj\Debug\net9.0\refint\Interfaces.dll
+C:\Users\lekeu\Desktop\AllFoulder\LearnInterface\Interfaces\obj\Debug\net9.0\Interfaces.pdb
+C:\Users\lekeu\Desktop\AllFoulder\LearnInterface\Interfaces\obj\Debug\net9.0\Interfaces.genruntimeconfig.cache
+C:\Users\lekeu\Desktop\AllFoulder\LearnInterface\Interfaces\obj\Debug\net9.0\ref\Interfaces.dll
